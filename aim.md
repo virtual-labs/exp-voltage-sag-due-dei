@@ -1,0 +1,1 @@
+### To investigate the temporary voltage sag caused by starting a large induction motor and to study how motor rating, source impedance, and starting method affect the voltage drop in an electrical power system.
